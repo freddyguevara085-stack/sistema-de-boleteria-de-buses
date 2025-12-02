@@ -1,0 +1,7 @@
+- Create SplashForm.cs and SplashForm.Designer.cs for the start screen with welcome message and auto-advance to LoginForm. ✓
+- Modify Program.cs to run SplashForm first. ✓
+- Update MainForm.Designer.cs: Add FlowLayoutPanel docked left with buttons for navigation (Passengers, Buses, Routes, Trips, Sales, Reports). ✓
+- Improve styles in MainForm.Designer.cs: Change BackColor to light blue, increase font sizes, adjust colors for a modern look. ✓
+- Update MainForm.cs: Add click handlers for navigation buttons. ✓
+- Improve styles in LoginForm.Designer.cs: Enhance colors and fonts for better appearance. ✓
+- Test the application flow: Splash -> Login -> MainForm with navigation.
